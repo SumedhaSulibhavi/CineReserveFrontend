@@ -1,0 +1,6 @@
+@CineReserve.api_HostAddress = http://localhost:5005
+
+GET {{CineReserve.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
