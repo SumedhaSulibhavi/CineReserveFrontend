@@ -1,0 +1,77 @@
+<div class="cinema-container">
+
+  <h2 class="show-name">
+  {{showName}}
+</h2>
+
+  <div class="screen">
+    SCREEN
+  </div>
+
+  <div class="seat-grid">
+
+    <div
+      class="seat-row"
+      *ngFor="let row of rows"
+    >
+
+      <div class="row-label">
+        {{row}}
+      </div>
+
+      <button
+
+  *ngFor="let seat of seatNumbers"
+
+  class="seat"
+
+  [class.booked]="isBooked(row,seat)"
+
+  [class.selected]="isSelected(row,seat)"
+
+  (click)="toggleSeat(row,seat)"
+
+>
+
+  {{seat}}
+
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="summary-panel">
+
+  <h3>
+    Booking Summary
+  </h3>
+
+  <p>
+    Selected Seats:
+  </p>
+
+  <div
+    *ngFor="let seat of selectedSeats"
+    class="selected-seat"
+  >
+    {{seat.rowNumber}} - {{seat.seatNumber}}
+  </div>
+
+  <hr>
+
+  <h4>
+    Total: ₹{{totalPrice}}
+  </h4>
+
+  <button
+    class="book-btn"
+    [disabled]="selectedSeats.length === 0"
+    (click)="bookTickets()"
+  >
+    Book Tickets
+  </button>
+
+</div>

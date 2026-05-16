@@ -1,0 +1,35 @@
+.success-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#081229;
+}
+
+.success-card{
+  background:white;
+  padding:50px;
+  border-radius:20px;
+  text-align:center;
+  width:400px;
+}
+
+.success-card h1{
+  color:green;
+  margin-bottom:20px;
+}
+
+.success-card p{
+  font-size:18px;
+  margin-bottom:30px;
+}
+
+.success-card button{
+  padding:12px 25px;
+  border:none;
+  background:#ff3b3b;
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+}

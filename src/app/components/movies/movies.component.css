@@ -1,0 +1,215 @@
+.hero-section{
+
+  min-height:100vh;
+
+  width:100%;
+
+  background-image:
+  linear-gradient(
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0.75)
+  ),
+
+  url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1974&auto=format&fit=crop');
+
+  background-size:cover;
+
+  background-position:center;
+
+  background-repeat:no-repeat;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+}
+
+.overlay{
+
+  text-align:center;
+
+  color:white;
+}
+
+.overlay h1{
+
+  font-size:72px;
+
+  font-weight:bold;
+
+  margin-bottom:20px;
+}
+
+.overlay p{
+
+  font-size:28px;
+
+  color:#d1d5db;
+}
+
+.movies-container{
+
+  background:#111827;
+
+  padding:60px;
+}
+
+.section-title{
+
+  color:white;
+
+  font-size:48px;
+
+  text-align:center;
+
+  margin-bottom:50px;
+
+  font-weight:bold;
+}
+
+.movie-grid{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(280px,1fr));
+
+  gap:30px;
+}
+
+.movie-card{
+
+  background:#1f2937;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.5);
+
+  transition:0.3s;
+}
+
+.movie-card:hover{
+
+  transform:translateY(-10px);
+}
+
+.movie-card img{
+
+  width:100%;
+
+  height:380px;
+
+  object-fit:cover;
+}
+
+.movie-content{
+
+  padding:20px;
+
+  color:white;
+}
+
+.movie-content h3{
+
+  font-size:28px;
+
+  margin-bottom:10px;
+}
+
+.movie-content p{
+
+  color:#9ca3af;
+
+  margin-bottom:20px;
+}
+
+.movie-content button{
+
+  width:100%;
+
+  border:none;
+
+  padding:12px;
+
+  border-radius:10px;
+
+  background:#ef4444;
+
+  color:white;
+
+  font-size:16px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+}
+
+.movie-content button:hover{
+
+  background:#dc2626;
+}
+
+.movie-card{
+  transition:0.3s ease;
+}
+
+.movie-card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+button{
+  transition:0.3s ease;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+.movie-count{
+  color:white;
+  text-align:center;
+  margin-bottom:20px;
+  font-size:18px;
+}
+
+.movies-container{
+  background:linear-gradient(to bottom,#081229,#000000);
+}
+
+.showtime-buttons{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin-top:15px;
+}
+
+.showtime-buttons button{
+  border:none;
+  padding:10px;
+  border-radius:10px;
+  background:#ff3b3b;
+  color:white;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.showtime-buttons button:hover{
+  transform:scale(1.05);
+  background:#ff5f5f;
+}
+
+.rating{
+
+  color:gold;
+
+  font-weight:bold;
+
+  margin-bottom:10px;
+
+  font-size:18px;
+}
